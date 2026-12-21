@@ -1,22 +1,22 @@
 {
-    "schema_version":  1,
-    "application":  "Ascend Trader",
-    "channel":  "BETA",
-    "version":  "0.2.1-beta",
-    "published_at":  "2026-11-24T19:45:03.6329265Z",
-    "minimum_supported_version":  "0.1.13-beta",
-    "cohorts":  [
-                    "BETA_B"
-                ],
-    "installer":  {
-                      "url":  "https://github.com/Wrobro1/ascend-trader-updates/releases/download/v0.2.1-beta/AscendTrader-Beta-0.2.1-beta-BETA_B-Setup.exe",
-                      "sha256":  "ac5c4de8c8f79f90c4059fc3b2189bd926857074fcf51d4076e0e50df02ffcbc",
-                      "size_bytes":  199246185
-                  },
-    "release_notes":  [
-                          "BETA_B recovery update from 0.1.13-beta to 0.2.1-beta",
-                          "Add read-only automation readiness diagnostic and retain SNAP support evidence export",
-                          "Preserve existing paper-only strategy and installation identity",
-                          "Automation remains disabled until SNAP reconciliation and installed acceptance are reviewed"
-                      ]
+  "schema_version": 1,
+  "application": "Ascend Trader",
+  "channel": "BETA",
+  "version": "0.2.3-beta",
+  "published_at": "2026-12-21T16:16:27Z",
+  "minimum_supported_version": "0.1.13-beta",
+  "cohorts": [
+    "BETA_B"
+  ],
+  "installer": {
+    "url": "https://github.com/Wrobro1/ascend-trader-updates/releases/download/v0.2.3-beta/AscendTrader-Beta-0.2.3-beta-BETA_B-Setup.exe",
+    "sha256": "d0bb5207af0ef393355bab3665a5ed10703183f5c8ad7ac9a7c28d52af600f79",
+    "size_bytes": 199304782
+  },
+  "release_notes": [
+    "BETA_B update to v0.2.3-beta from validated source checkpoint 50f48a7",
+    "Preserve existing installation identity, historical database, and configuration",
+    "Paper-trading-only; strategy 0.9.1 unchanged",
+    "BETA_B automation remains paused after upgrade until separate execution and exposure review"
+  ]
 }
