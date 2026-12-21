@@ -2,21 +2,21 @@
   "schema_version": 1,
   "application": "Ascend Trader",
   "channel": "BETA",
-  "version": "0.2.3-beta",
-  "published_at": "2026-12-21T16:16:27Z",
+  "version": "0.2.3-beta.1",
+  "published_at": "2026-12-21T20:42:45.329Z",
   "minimum_supported_version": "0.1.13-beta",
   "cohorts": [
     "BETA_B"
   ],
   "installer": {
-    "url": "https://github.com/Wrobro1/ascend-trader-updates/releases/download/v0.2.3-beta/AscendTrader-Beta-0.2.3-beta-BETA_B-Setup.exe",
-    "sha256": "d0bb5207af0ef393355bab3665a5ed10703183f5c8ad7ac9a7c28d52af600f79",
-    "size_bytes": 199304782
+    "url": "https://github.com/Wrobro1/ascend-trader-updates/releases/download/v0.2.3-beta.1/AscendTrader-Beta-0.2.3-beta.1-BETA_B-Setup.exe",
+    "sha256": "8c308ccafd185ffd002266ac7c1cd897e273dd8456d94e7b21122ae2926583f3",
+    "size_bytes": 199302526
   },
   "release_notes": [
-    "BETA_B update to v0.2.3-beta from validated source checkpoint 50f48a7",
-    "Preserve existing installation identity, historical database, and configuration",
-    "Paper-trading-only; strategy 0.9.1 unchanged",
-    "BETA_B automation remains paused after upgrade until separate execution and exposure review"
+    "Enforce maximum initial position allocation of 1.5% of account equity.",
+    "Bounded paper entry execution and duplicate submission protection.",
+    "Preserve strategy 0.9.1, existing installation identity, historical data and research collection.",
+    "Beta B automation remains paused until post-installation operational checks."
   ]
 }
